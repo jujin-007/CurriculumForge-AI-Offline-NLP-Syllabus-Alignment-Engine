@@ -1,0 +1,2 @@
+# CurriculumForge-AI-Offline-NLP-Syllabus-Alignment-Engine
+"An end-to-end, fully offline AI architecture designed to autonomously generate academic curricula and empirically evaluate industry skill gaps. Focusing on the intersection of generative AI and big data analytics, this engine extracts high-demand skills from job market datasets, dynamically injecting them into custom, UGC-compliant syllab
